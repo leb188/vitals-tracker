@@ -1,0 +1,117 @@
+[
+  {
+    "id": 1,
+    "name": "Elena Vance",
+    "birthYear": 1978,
+    "condition": "Hypertension",
+    "readings": [
+      {
+        "systolic": 138,
+        "diastolic": 86,
+        "heartRate": 72
+      },
+      {
+        "systolic": 145,
+        "diastolic": 92,
+        "heartRate": 78
+      },
+      {
+        "systolic": 141,
+        "diastolic": 89,
+        "heartRate": 75
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Marcus Sterling",
+    "birthYear": 1985,
+    "condition": "Healthy Baseline",
+    "readings": [
+      {
+        "systolic": 118,
+        "diastolic": 76,
+        "heartRate": 64
+      },
+      {
+        "systolic": 121,
+        "diastolic": 78,
+        "heartRate": 68
+      },
+      {
+        "systolic": 116,
+        "diastolic": 74,
+        "heartRate": 62
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Priya Nair",
+    "birthYear": 1964,
+    "condition": "Arrhythmia Monitoring",
+    "readings": [
+      {
+        "systolic": 132,
+        "diastolic": 82,
+        "heartRate": 88
+      },
+      {
+        "systolic": 142,
+        "diastolic": 88,
+        "heartRate": 94
+      },
+      {
+        "systolic": 129,
+        "diastolic": 80,
+        "heartRate": 85
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "David Morales",
+    "birthYear": 1992,
+    "condition": "Post-Exercise Check",
+    "readings": [
+      {
+        "systolic": 124,
+        "diastolic": 79,
+        "heartRate": 70
+      },
+      {
+        "systolic": 128,
+        "diastolic": 81,
+        "heartRate": 74
+      },
+      {
+        "systolic": 122,
+        "diastolic": 77,
+        "heartRate": 69
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Hannah Lindqvist",
+    "birthYear": 1971,
+    "condition": "Borderline Elevated",
+    "readings": [
+      {
+        "systolic": 139,
+        "diastolic": 85,
+        "heartRate": 71
+      },
+      {
+        "systolic": 140,
+        "diastolic": 87,
+        "heartRate": 73
+      },
+      {
+        "systolic": 136,
+        "diastolic": 84,
+        "heartRate": 70
+      }
+    ]
+  }
+]
